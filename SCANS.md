@@ -7,16 +7,23 @@
 
 
 ABSTRACT
+
 “SCANS” is a device which is made for solving problems such as power wastage, crowd control, security, public announcement etc. related to events organisation and managing public areas. The device is made such that it can solve all this problems through its functionalities such as switching system that will turn on/off any appliance automatically, give alert system, notifying system and counting system. 
+
 KEYWORDS 
+
 AISwitch mode, count switch mode, notifying mode, alert mode, counter, RFID system
+
 INTRODUCTION 
+
 “SCANS” is a device that consist of functionalities such as switching on/off appliances manually and automatically, Notifying people, Alerting System, Counting people. This all functionalities are needed for successful and efficient organisation of public events and also for managing college or schools labs and classes. 
         The device performs all this work by using its unique feature of differentiating between the person going inside or coming out of any room or passing through any area. Also the device is wireless, portable and can be easily installed anywhere. The device can be controlled through a mobile application called “Controller” which help device to switch between its functionality.
+
 RELATED WORK
  A lot of work is going on in the field of IOT, Image Processing and Machine Learning to manage crowd, to provide security and to reduce waste of power. Many organisations have been successful in achieving all this features using this technologies. But they provide all this things at huge amount of investment and takes years of time to give accurate results. 
   For example technologies such as machine learning requires large amount of data, advanced expensive computers, unpredictable and detection of errors is difficult. Similarly, Image processing requires expensive computational resources, much time to process image and can be biased.
 The “SCANS” overcomes all this disadvantages by its low cost, low power consumption, portability, accuracy and easy installation.
+
 PROPOSED METHODOLOGY
 The main algorithm that helps in achieving this all functionalities such as Switching, Counting, and Notifying is called AISwitch. 
 Algorithm:
@@ -45,7 +52,9 @@ Design:
                                                                                
                  
 Conclusion 
+
 The SCANS solves all the main problems related to organisation and management of events and labs. Due to device is wireless, have small size, low cost ,low power consumption and easy installation the device can be affordable to an organisation. The device also have good life time and can work continuously for hours. The only limitation is that the device is not capable of identifying or differentiating between people. This problem can be solved by adding RFID technology with the device and this is underdevelopment. 
+
 References:- 
 https://blog.gengo.com/machine-learning-drawbacks
 https://fedtechmagazine.com/article/2013/11/4-limitations-facial-recognition-technology
